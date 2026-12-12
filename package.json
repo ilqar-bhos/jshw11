@@ -1,0 +1,21 @@
+{
+  "name": "user-directory",
+  "version": "1.0.0",
+  "description": "User Directory mini project",
+  "main": "js/main.js",
+  "scripts": {
+    "start": "npx serve .",
+    "test": "node --test",
+    "lint": "eslint .",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {},
+  "type": "module",
+  "devDependencies": {
+    "@eslint/js": "^9.0.0",
+    "eslint": "^9.0.0",
+    "globals": "^15.0.0",
+    "prettier": "^3.0.0"
+  }
+}
